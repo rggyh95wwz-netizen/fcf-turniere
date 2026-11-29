@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8654-F-F1-2026-11-15-08001100@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20261115T080000
 DTEND;TZID=Europe/Zurich:20261115T110000
 SUMMARY:Hallenturnier F1: 6. Tobi-Öpfel-Cup 2026 (Neukirch-Egnach)
@@ -49,7 +49,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8654-F-F2-2026-11-15-11001400@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20261115T110000
 DTEND;TZID=Europe/Zurich:20261115T140000
 SUMMARY:Hallenturnier F2: 6. Tobi-Öpfel-Cup 2026 (Neukirch-Egnach)
@@ -72,7 +72,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8706-F-F2-2026-11-28-@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20261128T130000
 DTEND;TZID=Europe/Zurich:20261128T170000
 SUMMARY:Hallenturnier F2: FCA Chlausturnier (Amriswil)
@@ -83,20 +83,20 @@ DESCRIPTION:Team F | Kategorie F2 | 2. Stkl.\nüber eine Hallenlänge (Jah
  ue Zeit gemäss Spielplan)\nTreffpunkt: ca. 30 Min vor Spielbeginn\n\nHal
  le: Sporthalle Tellenfeld (Mehrzweckanlage)\nAdresse: untere Grenzstrasse
   10\, 8580 Amriswil\nAnfahrt: 36 Min / 34 km ab Frauenfeld\n\nAngemeldet 
- für FCF: FC Frauenfeld b\, FC Frauenfeld c\nStatus: geschlossen\n\nTrain
- er: noch offen\n\nAngemeldete Teams (10):\n- FC Amriswil Weiss 2\n- FC KS
- -Sulgen Team a\n- FC Tägerwilen Fa \n- FC Münsterlingen Fb1\n- FC Fraue
- nfeld b\n- FC Amriswil Weiss 1\n- FC Frauenfeld c\n- FC KS-Sulgen Team b\
- n- FC Tägerwilen Fb \n- FC Sirnach Fb\n\nAusschreibung: https://www.turn
- ieragenda.ch/de/event/detail/8706\nReglement: https://www.turnieragenda.c
- h/ressources/rules/reglement_87061.pdf
+ für FCF: FC Frauenfeld b\, FC Frauenfeld c\nStatus: vorbei\n\nTrainer: n
+ och offen\n\nAngemeldete Teams (10):\n- FC Amriswil Weiss 2\n- FC KS-Sulg
+ en Team a\n- FC Tägerwilen Fa \n- FC Münsterlingen Fb1\n- FC Frauenfeld
+  b\n- FC Amriswil Weiss 1\n- FC Frauenfeld c\n- FC KS-Sulgen Team b\n- FC
+  Tägerwilen Fb \n- FC Sirnach Fb\n\nAusschreibung: https://www.turnierag
+ enda.ch/de/event/detail/8706\nReglement: https://www.turnieragenda.ch/res
+ sources/rules/reglement_87061.pdf
 URL:https://www.turnieragenda.ch/de/event/detail/8706
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8706-F-F1-2026-11-28-@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20261128T080000
 DTEND;TZID=Europe/Zurich:20261128T120000
 SUMMARY:Hallenturnier F1: FCA Chlausturnier (Amriswil)
@@ -107,20 +107,20 @@ DESCRIPTION:Team F | Kategorie F1 | 1. Stkl.\nüber eine Hallenlänge (Jah
  e Zeit gemäss Spielplan)\nTreffpunkt: ca. 30 Min vor Spielbeginn\n\nHall
  e: Sporthalle Tellenfeld (Mehrzweckanlage)\nAdresse: untere Grenzstrasse 
  10\, 8580 Amriswil\nAnfahrt: 36 Min / 34 km ab Frauenfeld\n\nAngemeldet f
- ür FCF: FC Frauenfeld a\nStatus: geschlossen\n\nTrainer: noch offen\n\nA
- ngemeldete Teams (10):\n- FC Amriswil Team Rot 1\n- FC Neukirch-Egnach\n-
-  FC Münsterlingen\n- FC Sirnach Fa\n- FC Wil 1900 Fa\n- FC Amriswil Team
-  Rot 2\n- FC Neukirch-Egnach Fa2\n- FC Tägerwilen\n- FC Frauenfeld a\n- 
- FC Rickenbach\n\nAusschreibung: https://www.turnieragenda.ch/de/event/det
- ail/8706\nReglement: https://www.turnieragenda.ch/ressources/rules/reglem
- ent_87061.pdf
+ ür FCF: FC Frauenfeld a\nStatus: vorbei\n\nTrainer: noch offen\n\nAngeme
+ ldete Teams (10):\n- FC Amriswil Team Rot 1\n- FC Neukirch-Egnach\n- FC M
+ ünsterlingen\n- FC Sirnach Fa\n- FC Wil 1900 Fa\n- FC Amriswil Team Rot 
+ 2\n- FC Neukirch-Egnach Fa2\n- FC Tägerwilen\n- FC Frauenfeld a\n- FC Ri
+ ckenbach\n\nAusschreibung: https://www.turnieragenda.ch/de/event/detail/8
+ 706\nReglement: https://www.turnieragenda.ch/ressources/rules/reglement_8
+ 7061.pdf
 URL:https://www.turnieragenda.ch/de/event/detail/8706
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8644-F-F1-2026-12-05-13001700@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20261205T130000
 DTEND;TZID=Europe/Zurich:20261205T170000
 SUMMARY:Hallenturnier F1: FC Wängi - 19. Chlausturnier 2026 (Wängi)
@@ -141,7 +141,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8258-F-F2-2026-12-05-@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20261205T130000
 DTEND;TZID=Europe/Zurich:20261205T170000
 SUMMARY:Hallenturnier F2: 2. FC Märstetten -LIGNOX 2026 (Märstetten)
@@ -163,7 +163,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8793-F-F1-2027-01-10-@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20270110T110000
 DTEND;TZID=Europe/Zurich:20270110T140000
 SUMMARY:Hallenturnier F1: 11. FC Flawil Futsalcup (Flawil)
@@ -184,7 +184,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8793-F-F2-2027-01-10-@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20270110T130000
 DTEND;TZID=Europe/Zurich:20270110T170000
 SUMMARY:Hallenturnier F2: 11. FC Flawil Futsalcup (Flawil)
@@ -206,7 +206,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8194-F-F3-2027-01-16-10151230@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20270116T101500
 DTEND;TZID=Europe/Zurich:20270116T123000
 SUMMARY:Hallenturnier F3: 34. Freihof Gossauer Hallenturnier 2027 (Gossau)
@@ -226,7 +226,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8194-F-F2-2027-01-16-08001015@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20270116T080000
 DTEND;TZID=Europe/Zurich:20270116T101500
 SUMMARY:Hallenturnier F2: 34. Freihof Gossauer Hallenturnier 2027 (Gossau)
@@ -246,7 +246,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8217-F-F-2027-01-17-@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20270117T080000
 DTEND;TZID=Europe/Zurich:20270117T120000
 SUMMARY:Hallenturnier F: Hallenmasters powered by Elektro Widmer (Bazenhei
@@ -268,7 +268,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9152-F-F1-2027-01-23-@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20270123T130000
 DTEND;TZID=Europe/Zurich:20270123T170000
 SUMMARY:Hallenturnier F1: Hallenturnier FC Münchwilen (Münchwilen)
@@ -289,7 +289,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9152-F-F2-2027-01-23-@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20270123T080000
 DTEND;TZID=Europe/Zurich:20270123T120000
 SUMMARY:Hallenturnier F2: Hallenturnier FC Münchwilen (Münchwilen)
@@ -312,7 +312,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8734-F-F-2027-02-13-@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20270213T080000
 DTEND;TZID=Europe/Zurich:20270213T120000
 SUMMARY:Hallenturnier F: Hallenturnier FC Frauenfeld (Frauenfeld)
@@ -337,7 +337,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8680-F-F-2027-02-28-@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20270228T130000
 DTEND;TZID=Europe/Zurich:20270228T170000
 SUMMARY:Hallenturnier F: ASC Soccer Cup Illnau-Effretikon (Illnau-Effretik
@@ -361,7 +361,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8680-F-F-2027-02-28-@fcf-turniere
-DTSTAMP:20261128T045844Z
+DTSTAMP:20261129T050319Z
 DTSTART;TZID=Europe/Zurich:20270228T080000
 DTEND;TZID=Europe/Zurich:20270228T120000
 SUMMARY:Hallenturnier F: ASC Soccer Cup Illnau-Effretikon (Illnau-Effretik
