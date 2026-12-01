@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8591-D-D-2026-11-29-16151945@fcf-turniere
-DTSTAMP:20261130T051521Z
+DTSTAMP:20261201T061137Z
 DTSTART;TZID=Europe/Zurich:20261129T161500
 DTEND;TZID=Europe/Zurich:20261129T194500
 SUMMARY:Hallenturnier D: 52. Hallenturnier FC Weinfelden-Bürglen (Weinfel
@@ -48,7 +48,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8909-D-D-2026-12-12-13151730@fcf-turniere
-DTSTAMP:20261130T051521Z
+DTSTAMP:20261201T061137Z
 DTSTART;TZID=Europe/Zurich:20261212T131500
 DTEND;TZID=Europe/Zurich:20261212T173000
 SUMMARY:Hallenturnier D: 38. Adventsturnier SC Veltheim 2026 (Winterthur)
@@ -59,19 +59,19 @@ DESCRIPTION:Team D-Promotion | 1. Stkl. / 2. Stkl.\n1. und 2. Stärkeklass
  a. 30 Min vor Spielbeginn\n\nHalle: Dreifachhalle Kantonsschule Rychenber
  g\nAdresse: Rychenbergstrasse 110\, 8400 Winterthur\nAnfahrt: 18 Min / 19
   km ab Frauenfeld\n\nAngemeldet für FCF: FC Frauenfeld\, FC Frauenfeld B
- \nStatus: ausgebucht\n\nTrainer: noch offen\n\nAngemeldete Teams (10):\n-
-  SC Veltheim D9b\n- SC Veltheim D9c\n- FC Phönix Seen D9c\n- SC Veltheim
-  SCV C Juniorinnen\n- FC Oberwinterthur Db\n- FC Frauenfeld\n- FC Frauenf
- eld B\n- SC Veltheim Junioren D-7\n- Zürich City SC\n- FR BLACK U12\n\nA
- usschreibung: https://www.turnieragenda.ch/de/event/detail/8909\nReglemen
- t: https://www.turnieragenda.ch/ressources/rules/reglement_7825.pdf
+ \nStatus: geschlossen\n\nTrainer: noch offen\n\nAngemeldete Teams (10):\n
+ - SC Veltheim D9b\n- SC Veltheim D9c\n- FC Phönix Seen D9c\n- SC Velthei
+ m SCV C Juniorinnen\n- FC Oberwinterthur Db\n- FC Frauenfeld\n- FC Frauen
+ feld B\n- SC Veltheim Junioren D-7\n- Zürich City SC\n- FR BLACK U12\n\n
+ Ausschreibung: https://www.turnieragenda.ch/de/event/detail/8909\nRegleme
+ nt: https://www.turnieragenda.ch/ressources/rules/reglement_7825.pdf
 URL:https://www.turnieragenda.ch/de/event/detail/8909
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8462-D-D9-2026-12-13-@fcf-turniere
-DTSTAMP:20261130T051521Z
+DTSTAMP:20261201T061137Z
 DTSTART;TZID=Europe/Zurich:20261213T080000
 DTEND;TZID=Europe/Zurich:20261213T170000
 SUMMARY:Hallenturnier D9: RAIFFEISEN Futsal Juniors CUP (Amriswil)
@@ -80,20 +80,20 @@ DESCRIPTION:Team D-Promotion | Kategorie D9 | 1. Stkl.\n1. Stkl.\n\nZeit:
  So 13.12.2026\, 08:00-17:00 (Zeit noch offen\, genaue Zeit gemäss Spielp
  lan)\nTreffpunkt: ca. 30 Min vor Spielbeginn\n\nHalle: Sportanlage Tellen
  feld\nAdresse: Untere Grenzstrasse 10\, 8580 Amriswil\nAnfahrt: 36 Min / 
- 34 km ab Frauenfeld\n\nAngemeldet für FCF: FC Frauenfeld\nStatus: ausgeb
- ucht\n\nTrainer: noch offen\n\nAngemeldete Teams (12):\n- FC Weinfelden-B
- ürglen D9 Promotion\n- FC Amriswil D9a\n- Blum FC Höchst U14 / Vorarlbe
- rg\n- FC Frauenfeld\n- FC Gossau SG D9\n- FC Rorschach-Goldach 17 Da\n- F
- C Herisau D 9 Promo\n- FC Romanshorn Dc\n- FC Romanshorn\n- FC Flawil Da\
- n- FC Weinfelden-Bürglen\n- Kickers United (Aut)\n\nAusschreibung: https
- ://www.turnieragenda.ch/de/event/detail/8462
+ 34 km ab Frauenfeld\n\nAngemeldet für FCF: FC Frauenfeld\nStatus: geschl
+ ossen\n\nTrainer: noch offen\n\nAngemeldete Teams (12):\n- FC Weinfelden-
+ Bürglen D9 Promotion\n- FC Amriswil D9a\n- Blum FC Höchst U14 / Vorarlb
+ erg\n- FC Frauenfeld\n- FC Gossau SG D9\n- FC Rorschach-Goldach 17 Da\n- 
+ FC Herisau D 9 Promo\n- FC Romanshorn Dc\n- FC Romanshorn\n- FC Flawil Da
+ \n- FC Weinfelden-Bürglen\n- Kickers United (Aut)\n\nAusschreibung: http
+ s://www.turnieragenda.ch/de/event/detail/8462
 URL:https://www.turnieragenda.ch/de/event/detail/8462
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8217-D-D9-2027-01-10-@fcf-turniere
-DTSTAMP:20261130T051521Z
+DTSTAMP:20261201T061137Z
 DTSTART;TZID=Europe/Zurich:20270110T130000
 DTEND;TZID=Europe/Zurich:20270110T170000
 SUMMARY:Hallenturnier D9: Hallenmasters powered by Elektro Widmer (Bazenhe
@@ -117,7 +117,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8748-D-D9-2027-01-31-@fcf-turniere
-DTSTAMP:20261130T051521Z
+DTSTAMP:20261201T061137Z
 DTSTART;TZID=Europe/Zurich:20270131T080000
 DTEND;TZID=Europe/Zurich:20270131T120000
 SUMMARY:Hallenturnier D9: Wiler Bär Cup (Wil SG)
@@ -139,7 +139,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9153-D-D9-2027-02-28-@fcf-turniere
-DTSTAMP:20261130T051521Z
+DTSTAMP:20261201T061137Z
 DTSTART;TZID=Europe/Zurich:20270228T110000
 DTEND;TZID=Europe/Zurich:20270228T140000
 SUMMARY:Hallenturnier D9: Hallenturnier FC Münchwilen (Münchwilen)
