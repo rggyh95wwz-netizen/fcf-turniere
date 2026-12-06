@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9086-FF-11-FF-11-2027-01-24-@fcf-turniere
-DTSTAMP:20261204T050928Z
+DTSTAMP:20261206T050114Z
 DTSTART;TZID=Europe/Zurich:20270124T080000
 DTEND;TZID=Europe/Zurich:20270124T120000
 SUMMARY:Hallenturnier FF-11: Neujahr-Hallenturnier (Bülach)
@@ -35,19 +35,19 @@ DESCRIPTION:Team FF-11\n1. / 2. Stärkeklasse\n\nZeit: So 24.01.2027\, 08:
  00-12:00 (Vormittag\, genaue Zeit gemäss Spielplan)\nTreffpunkt: ca. 30 
  Min vor Spielbeginn\n\nHalle: Hirslen\nAdresse: Hochfelderstrasse 75\, 81
  80 Bülach\nAnfahrt: 34 Min / 34 km ab Frauenfeld\n\nAngemeldet für FCF:
-  FC Frauenfeld\nStatus: offen\n\nTrainer: noch offen\n\nAngemeldete Teams
-  (9):\n- FC Bülach FF Züri Unterland\n- FC Dübendorf FC.Dübi Girls E\
- n- FC Embrach\n- SV Höngg\n- FC Wallisellen\n- FC Unterstrass\n- Zug 94 
- Weiss\n- FC Schlieren Juniorinnen E\n- FC Frauenfeld\n\nAusschreibung: ht
- tps://www.turnieragenda.ch/de/event/detail/9086\nReglement: https://www.t
- urnieragenda.ch/ressources/rules/reglement_90862.pdf
+  FC Frauenfeld\nStatus: ausgebucht\n\nTrainer: noch offen\n\nAngemeldete 
+ Teams (9):\n- FC Bülach FF Züri Unterland\n- FC Dübendorf FC.Dübi Gir
+ ls E\n- FC Embrach\n- SV Höngg\n- FC Wallisellen\n- FC Unterstrass\n- Zu
+ g 94 Weiss\n- FC Schlieren Juniorinnen E\n- FC Frauenfeld\n\nAusschreibun
+ g: https://www.turnieragenda.ch/de/event/detail/9086\nReglement: https://
+ www.turnieragenda.ch/ressources/rules/reglement_90862.pdf
 URL:https://www.turnieragenda.ch/de/event/detail/9086
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8734-FF-11-FF-11-2027-02-13-@fcf-turniere
-DTSTAMP:20261204T050928Z
+DTSTAMP:20261206T050114Z
 DTSTART;TZID=Europe/Zurich:20270213T130000
 DTEND;TZID=Europe/Zurich:20270213T170000
 SUMMARY:Hallenturnier FF-11: Hallenturnier FC Frauenfeld (Frauenfeld)

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8591-D-D-2026-11-29-16151945@fcf-turniere
-DTSTAMP:20261204T050928Z
+DTSTAMP:20261206T050114Z
 DTSTART;TZID=Europe/Zurich:20261129T161500
 DTEND;TZID=Europe/Zurich:20261129T194500
 SUMMARY:Hallenturnier D: 52. Hallenturnier FC Weinfelden-Bürglen (Weinfel
@@ -48,14 +48,38 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8909-D-D-2026-12-12-13151730@fcf-turniere
-DTSTAMP:20261204T050928Z
+DTSTAMP:20261206T050114Z
 DTSTART;TZID=Europe/Zurich:20261212T131500
 DTEND;TZID=Europe/Zurich:20261212T173000
-SUMMARY:Hallenturnier D: 38. Adventsturnier SC Veltheim 2026 (Winterthur)
+SUMMARY:ABGESAGT? Hallenturnier D: 38. Adventsturnier SC Veltheim 2026 (Wi
+ nterthur)
 LOCATION:Dreifachhalle Kantonsschule Rychenberg\, Rychenbergstrasse 110\, 
  8400 Winterthur
 DESCRIPTION:Team D-Promotion | 1. Stkl. / 2. Stkl.\n1. und 2. Stärkeklass
  e / und Juniorinnen C\n\nZeit: Sa 12.12.2026\, 13:15-17:30\nTreffpunkt: c
+ a. 30 Min vor Spielbeginn\n\nHalle: Dreifachhalle Kantonsschule Rychenber
+ g\nAdresse: Rychenbergstrasse 110\, 8400 Winterthur\nAnfahrt: 18 Min / 19
+  km ab Frauenfeld\n\nAngemeldet für FCF: FC Frauenfeld\, FC Frauenfeld B
+ \nStatus: entfernt\n\nTrainer: noch offen\n\nAngemeldete Teams (10):\n- S
+ C Veltheim D9b\n- SC Veltheim D9c\n- FC Phönix Seen D9c\n- SC Veltheim S
+ CV C Juniorinnen\n- FC Oberwinterthur Db\n- FC Frauenfeld\n- FC Frauenfel
+ d B\n- SC Veltheim Junioren D-7\n- Zürich City SC\n- FR BLACK U12\n\nAus
+ schreibung: https://www.turnieragenda.ch/de/event/detail/8909\nReglement:
+  https://www.turnieragenda.ch/ressources/rules/reglement_7825.pdf
+URL:https://www.turnieragenda.ch/de/event/detail/8909
+STATUS:CANCELLED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8909-D-D-2026-12-12-13451820@fcf-turniere
+DTSTAMP:20261206T050114Z
+DTSTART;TZID=Europe/Zurich:20261212T134500
+DTEND;TZID=Europe/Zurich:20261212T182000
+SUMMARY:Hallenturnier D: 38. Adventsturnier SC Veltheim 2026 (Winterthur)
+LOCATION:Dreifachhalle Kantonsschule Rychenberg\, Rychenbergstrasse 110\, 
+ 8400 Winterthur
+DESCRIPTION:Team D-Promotion | 1. Stkl. / 2. Stkl.\n1. und 2. Stärkeklass
+ e / und Juniorinnen C\n\nZeit: Sa 12.12.2026\, 13:45-18:20\nTreffpunkt: c
  a. 30 Min vor Spielbeginn\n\nHalle: Dreifachhalle Kantonsschule Rychenber
  g\nAdresse: Rychenbergstrasse 110\, 8400 Winterthur\nAnfahrt: 18 Min / 19
   km ab Frauenfeld\n\nAngemeldet für FCF: FC Frauenfeld\, FC Frauenfeld B
@@ -64,14 +88,14 @@ DESCRIPTION:Team D-Promotion | 1. Stkl. / 2. Stkl.\n1. und 2. Stärkeklass
  m SCV C Juniorinnen\n- FC Oberwinterthur Db\n- FC Frauenfeld\n- FC Frauen
  feld B\n- SC Veltheim Junioren D-7\n- Zürich City SC\n- FR BLACK U12\n\n
  Ausschreibung: https://www.turnieragenda.ch/de/event/detail/8909\nRegleme
- nt: https://www.turnieragenda.ch/ressources/rules/reglement_7825.pdf
+ nt: https://www.turnieragenda.ch/ressources/rules/reglement_8909.pdf
 URL:https://www.turnieragenda.ch/de/event/detail/8909
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8462-D-D9-2026-12-13-@fcf-turniere
-DTSTAMP:20261204T050928Z
+DTSTAMP:20261206T050114Z
 DTSTART;TZID=Europe/Zurich:20261213T080000
 DTEND;TZID=Europe/Zurich:20261213T170000
 SUMMARY:Hallenturnier D9: RAIFFEISEN Futsal Juniors CUP (Amriswil)
@@ -93,7 +117,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8217-D-D9-2027-01-10-@fcf-turniere
-DTSTAMP:20261204T050928Z
+DTSTAMP:20261206T050114Z
 DTSTART;TZID=Europe/Zurich:20270110T130000
 DTEND;TZID=Europe/Zurich:20270110T170000
 SUMMARY:Hallenturnier D9: Hallenmasters powered by Elektro Widmer (Bazenhe
@@ -117,7 +141,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8748-D-D9-2027-01-31-@fcf-turniere
-DTSTAMP:20261204T050928Z
+DTSTAMP:20261206T050114Z
 DTSTART;TZID=Europe/Zurich:20270131T080000
 DTEND;TZID=Europe/Zurich:20270131T120000
 SUMMARY:Hallenturnier D9: Wiler Bär Cup (Wil SG)
@@ -139,7 +163,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9153-D-D9-2027-02-28-@fcf-turniere
-DTSTAMP:20261204T050928Z
+DTSTAMP:20261206T050114Z
 DTSTART;TZID=Europe/Zurich:20270228T110000
 DTEND;TZID=Europe/Zurich:20270228T140000
 SUMMARY:Hallenturnier D9: Hallenturnier FC Münchwilen (Münchwilen)
