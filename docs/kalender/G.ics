@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8439-G-G-2026-11-22-14001700@fcf-turniere
-DTSTAMP:20261209T052816Z
+DTSTAMP:20261210T054212Z
 DTSTART;TZID=Europe/Zurich:20261122T140000
 DTEND;TZID=Europe/Zurich:20261122T170000
 SUMMARY:Hallenturnier G: EduFoot Trophy\, Hinwil\, 1. Quali (Hinwil)
@@ -46,7 +46,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8591-G-G1-2026-11-29-08301130@fcf-turniere
-DTSTAMP:20261209T052816Z
+DTSTAMP:20261210T054212Z
 DTSTART;TZID=Europe/Zurich:20261129T083000
 DTEND;TZID=Europe/Zurich:20261129T113000
 SUMMARY:Hallenturnier G1: 52. Hallenturnier FC Weinfelden-Bürglen (Weinfe
@@ -67,7 +67,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8644-G-G-2026-12-06-13001630@fcf-turniere
-DTSTAMP:20261209T052816Z
+DTSTAMP:20261210T054212Z
 DTSTART;TZID=Europe/Zurich:20261206T130000
 DTEND;TZID=Europe/Zurich:20261206T163000
 SUMMARY:Hallenturnier G: FC Wängi - 19. Chlausturnier 2026 (Wängi)
@@ -87,7 +87,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8420-G-G-2026-12-12-@fcf-turniere
-DTSTAMP:20261209T052816Z
+DTSTAMP:20261210T054212Z
 DTSTART;TZID=Europe/Zurich:20261212T080000
 DTEND;TZID=Europe/Zurich:20261212T120000
 SUMMARY:Hallenturnier G: Raiffeisen Mädchen+Junioren Hallen Cup26 (Kreuzl
@@ -110,7 +110,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8662-G-G1-2026-12-20-@fcf-turniere
-DTSTAMP:20261209T052816Z
+DTSTAMP:20261210T054212Z
 DTSTART;TZID=Europe/Zurich:20261220T080000
 DTEND;TZID=Europe/Zurich:20261220T120000
 SUMMARY:Hallenturnier G1: 7 CRS Juniorenturnier (Winterthur)
@@ -128,7 +128,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8678-G-G-2027-01-09-@fcf-turniere
-DTSTAMP:20261209T052816Z
+DTSTAMP:20261210T054212Z
 DTSTART;TZID=Europe/Zurich:20270109T080000
 DTEND;TZID=Europe/Zurich:20270109T120000
 SUMMARY:Hallenturnier G: ASC Soccer Cup Gossau (Gossau)
@@ -138,18 +138,18 @@ DESCRIPTION:Team G | 1. Stkl. / 2. Stkl. / 3. Stkl.\nG1 / G2 / G3\n\nZeit:
  nTreffpunkt: ca. 30 Min vor Spielbeginn\n\nHalle: AL Arena\nAdresse: Altr
  ütistrasse 3\, 8652 Gossau\nAnfahrt: 44 Min / 54 km ab Frauenfeld\n\nAng
  emeldet für FCF: FC Frauenfeld\nStatus: offen\n\nTrainer: noch offen\n\n
- Angemeldete Teams (7):\n- FC Frauenfeld\n- FC Wetzikon Team 1\n- FC Wetzi
+ Angemeldete Teams (9):\n- FC Frauenfeld\n- FC Wetzikon Team 1\n- FC Wetzi
  kon Team 2\n- FC Urdorf\n- FC Volketswil\n- FC Rüti G2\n- FC Volketswil 
- Fc Volketswil G1\n\nAusschreibung: https://www.turnieragenda.ch/de/event/
- detail/8678\nReglement: https://www.turnieragenda.ch/ressources/rules/reg
- lement_8678.pdf
+ Fc Volketswil G1\n- FC Glattbrugg G1\n- FC Zürich-Affoltern Gb\n\nAussch
+ reibung: https://www.turnieragenda.ch/de/event/detail/8678\nReglement: ht
+ tps://www.turnieragenda.ch/ressources/rules/reglement_8678.pdf
 URL:https://www.turnieragenda.ch/de/event/detail/8678
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8748-G-G-2027-01-30-@fcf-turniere
-DTSTAMP:20261209T052816Z
+DTSTAMP:20261210T054212Z
 DTSTART;TZID=Europe/Zurich:20270130T080000
 DTEND;TZID=Europe/Zurich:20270130T120000
 SUMMARY:Hallenturnier G: Wiler Bär Cup (Wil SG)
@@ -170,7 +170,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8734-G-G-2027-02-13-@fcf-turniere
-DTSTAMP:20261209T052816Z
+DTSTAMP:20261210T054212Z
 DTSTART;TZID=Europe/Zurich:20270213T110000
 DTEND;TZID=Europe/Zurich:20270213T140000
 SUMMARY:Hallenturnier G: Hallenturnier FC Frauenfeld (Frauenfeld)
@@ -181,20 +181,20 @@ DESCRIPTION:Team G\nSpiele a 10 Min. pro Team (Modus 4 + 1)\n\nZeit: Sa 13
  kt: ca. 30 Min vor Spielbeginn\n\nHalle: Dreifachturnhalle Kantonsschule 
  Frauenfeld\nAdresse: Sternwartestr. 5\, 8500 Frauenfeld\nAnfahrt: 3 Min /
   1 km ab Frauenfeld\n\nAngemeldet für FCF: FC Frauenfeld\, FC Frauenfeld
-  G-c / 3. Mannschaft\, FC Frauenfeld Team G b\nStatus: offen\n\nTrainer: 
- noch offen\n\nAngemeldete Teams (11):\n- SC Aadorf Gc\n- FC Frauenfeld\n-
-  FC Frauenfeld G-c / 3. Mannschaft\n- FC Frauenfeld Team G b\n- FC Wil 19
- 00 Ga\n- SC Brühl Krönli Kids\n- FC Elgg\n- FC Weinfelden-Bürglen\n- F
- C Gossau SG FC Gossau Gc + Fc Gossau Gd\n- FC Gossau SG Team Gd\n- FC Esc
- hlikon G Junioren\n\nAusschreibung: https://www.turnieragenda.ch/de/event
- /detail/8734
+  G-c / 3. Mannschaft\, FC Frauenfeld Team G b\nStatus: ausgebucht\n\nTrai
+ ner: noch offen\n\nAngemeldete Teams (11):\n- SC Aadorf Gc\n- FC Frauenfe
+ ld\n- FC Frauenfeld G-c / 3. Mannschaft\n- FC Frauenfeld Team G b\n- FC W
+ il 1900 Ga\n- SC Brühl Krönli Kids\n- FC Elgg\n- FC Weinfelden-Bürglen
+ \n- FC Gossau SG FC Gossau Gc + Fc Gossau Gd\n- FC Gossau SG Team Gd\n- F
+ C Eschlikon G Junioren\n\nAusschreibung: https://www.turnieragenda.ch/de/
+ event/detail/8734
 URL:https://www.turnieragenda.ch/de/event/detail/8734
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8680-G-G-2027-02-27-@fcf-turniere
-DTSTAMP:20261209T052816Z
+DTSTAMP:20261210T054212Z
 DTSTART;TZID=Europe/Zurich:20270227T080000
 DTEND;TZID=Europe/Zurich:20270227T120000
 SUMMARY:Hallenturnier G: ASC Soccer Cup Illnau-Effretikon (Illnau-Effretik
@@ -218,7 +218,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8960-G-G-2027-03-07-@fcf-turniere
-DTSTAMP:20261209T052816Z
+DTSTAMP:20261210T054212Z
 DTSTART;TZID=Europe/Zurich:20270307T080000
 DTEND;TZID=Europe/Zurich:20270307T120000
 SUMMARY:Hallenturnier G: Alti Badi Cup 2027 (Kreuzlingen)
