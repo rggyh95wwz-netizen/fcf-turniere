@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8591-D-D-2026-11-29-16151945@fcf-turniere
-DTSTAMP:20261211T053447Z
+DTSTAMP:20261212T052019Z
 DTSTART;TZID=Europe/Zurich:20261129T161500
 DTEND;TZID=Europe/Zurich:20261129T194500
 SUMMARY:Hallenturnier D: 52. Hallenturnier FC Weinfelden-Bürglen (Weinfel
@@ -47,7 +47,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8909-D-D-2026-12-12-13151730@fcf-turniere
-DTSTAMP:20261211T053447Z
+DTSTAMP:20261212T052019Z
 DTSTART;TZID=Europe/Zurich:20261212T131500
 DTEND;TZID=Europe/Zurich:20261212T173000
 SUMMARY:ABGESAGT? Hallenturnier D: 38. Adventsturnier SC Veltheim 2026 (Wi
@@ -71,7 +71,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8909-D-D-2026-12-12-13451820@fcf-turniere
-DTSTAMP:20261211T053447Z
+DTSTAMP:20261212T052019Z
 DTSTART;TZID=Europe/Zurich:20261212T134500
 DTEND;TZID=Europe/Zurich:20261212T182000
 SUMMARY:Hallenturnier D: 38. Adventsturnier SC Veltheim 2026 (Winterthur)
@@ -82,19 +82,19 @@ DESCRIPTION:Team D | 1. Stkl. / 2. Stkl.\n1. und 2. Stärkeklasse / und Ju
  vor Spielbeginn\n\nHalle: Dreifachhalle Kantonsschule Rychenberg\nAdresse
  : Rychenbergstrasse 110\, 8400 Winterthur\nAnfahrt: 18 Min / 19 km ab Fra
  uenfeld\n\nAngemeldet für FCF: FC Frauenfeld\, FC Frauenfeld B\nStatus: 
- ausgebucht\n\nTrainer: noch offen\n\nAngemeldete Teams (10):\n- SC Velthe
- im D9b\n- SC Veltheim D9c\n- FC Phönix Seen D9c\n- SC Veltheim SCV C Jun
- iorinnen\n- FC Oberwinterthur Db\n- FC Frauenfeld\n- FC Frauenfeld B\n- S
- C Veltheim Junioren D-7\n- Zürich City SC\n- FR BLACK U12\n\nAusschreibu
- ng: https://www.turnieragenda.ch/de/event/detail/8909\nReglement: https:/
- /www.turnieragenda.ch/ressources/rules/reglement_8909.pdf
+ geschlossen\n\nTrainer: noch offen\n\nAngemeldete Teams (10):\n- SC Velth
+ eim D9b\n- SC Veltheim D9c\n- FC Phönix Seen D9c\n- SC Veltheim SCV C Ju
+ niorinnen\n- FC Oberwinterthur Db\n- FC Frauenfeld\n- FC Frauenfeld B\n- 
+ SC Veltheim Junioren D-7\n- Zürich City SC\n- FR BLACK U12\n\nAusschreib
+ ung: https://www.turnieragenda.ch/de/event/detail/8909\nReglement: https:
+ //www.turnieragenda.ch/ressources/rules/reglement_8909.pdf
 URL:https://www.turnieragenda.ch/de/event/detail/8909
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8462-D-D9-2026-12-13-@fcf-turniere
-DTSTAMP:20261211T053447Z
+DTSTAMP:20261212T052019Z
 DTSTART;TZID=Europe/Zurich:20261213T080000
 DTEND;TZID=Europe/Zurich:20261213T170000
 SUMMARY:ABGESAGT? Hallenturnier D9: RAIFFEISEN Futsal Juniors CUP (Amriswi
@@ -117,7 +117,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8462-D-D9-2026-12-13-@fcf-turniere
-DTSTAMP:20261211T053447Z
+DTSTAMP:20261212T052019Z
 DTSTART;TZID=Europe/Zurich:20261213T080000
 DTEND;TZID=Europe/Zurich:20261213T170000
 SUMMARY:Hallenturnier D9: RAIFFEISEN Futsal Juniors CUP (Amriswil)
@@ -139,7 +139,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8217-D-D9-2027-01-10-@fcf-turniere
-DTSTAMP:20261211T053447Z
+DTSTAMP:20261212T052019Z
 DTSTART;TZID=Europe/Zurich:20270110T130000
 DTEND;TZID=Europe/Zurich:20270110T170000
 SUMMARY:Hallenturnier D9: Hallenmasters powered by Elektro Widmer (Bazenhe
@@ -162,7 +162,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9079-D-D7-2027-01-16-17002000@fcf-turniere
-DTSTAMP:20261211T053447Z
+DTSTAMP:20261212T052019Z
 DTSTART;TZID=Europe/Zurich:20270116T170000
 DTEND;TZID=Europe/Zurich:20270116T200000
 SUMMARY:Hallenturnier D7: Hallenmaster 2027 (Müllheim)
@@ -184,7 +184,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8748-D-D9-2027-01-31-@fcf-turniere
-DTSTAMP:20261211T053447Z
+DTSTAMP:20261212T052019Z
 DTSTART;TZID=Europe/Zurich:20270131T080000
 DTEND;TZID=Europe/Zurich:20270131T120000
 SUMMARY:Hallenturnier D9: Wiler Bär Cup (Wil SG)
@@ -205,7 +205,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9153-D-D9-2027-02-28-@fcf-turniere
-DTSTAMP:20261211T053447Z
+DTSTAMP:20261212T052019Z
 DTSTART;TZID=Europe/Zurich:20270228T110000
 DTEND;TZID=Europe/Zurich:20270228T140000
 SUMMARY:Hallenturnier D9: Hallenturnier FC Münchwilen (Münchwilen)

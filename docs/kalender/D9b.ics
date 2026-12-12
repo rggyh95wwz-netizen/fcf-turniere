@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8909-D-D-2026-12-12-13151730@fcf-turniere
-DTSTAMP:20261211T053447Z
+DTSTAMP:20261212T052019Z
 DTSTART;TZID=Europe/Zurich:20261212T131500
 DTEND;TZID=Europe/Zurich:20261212T173000
 SUMMARY:ABGESAGT? Hallenturnier D: 38. Adventsturnier SC Veltheim 2026 (Wi
@@ -50,7 +50,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8909-D-D-2026-12-12-13451820@fcf-turniere
-DTSTAMP:20261211T053447Z
+DTSTAMP:20261212T052019Z
 DTSTART;TZID=Europe/Zurich:20261212T134500
 DTEND;TZID=Europe/Zurich:20261212T182000
 SUMMARY:Hallenturnier D: 38. Adventsturnier SC Veltheim 2026 (Winterthur)
@@ -61,19 +61,19 @@ DESCRIPTION:Team D9b | 1. Stkl. / 2. Stkl.\n1. und 2. Stärkeklasse / und
  n vor Spielbeginn\n\nHalle: Dreifachhalle Kantonsschule Rychenberg\nAdres
  se: Rychenbergstrasse 110\, 8400 Winterthur\nAnfahrt: 18 Min / 19 km ab F
  rauenfeld\n\nAngemeldet für FCF: FC Frauenfeld\, FC Frauenfeld B\nStatus
- : ausgebucht\n\nTrainer: noch offen\n\nAngemeldete Teams (10):\n- SC Velt
- heim D9b\n- SC Veltheim D9c\n- FC Phönix Seen D9c\n- SC Veltheim SCV C J
- uniorinnen\n- FC Oberwinterthur Db\n- FC Frauenfeld\n- FC Frauenfeld B\n-
-  SC Veltheim Junioren D-7\n- Zürich City SC\n- FR BLACK U12\n\nAusschrei
- bung: https://www.turnieragenda.ch/de/event/detail/8909\nReglement: https
- ://www.turnieragenda.ch/ressources/rules/reglement_8909.pdf
+ : geschlossen\n\nTrainer: noch offen\n\nAngemeldete Teams (10):\n- SC Vel
+ theim D9b\n- SC Veltheim D9c\n- FC Phönix Seen D9c\n- SC Veltheim SCV C 
+ Juniorinnen\n- FC Oberwinterthur Db\n- FC Frauenfeld\n- FC Frauenfeld B\n
+ - SC Veltheim Junioren D-7\n- Zürich City SC\n- FR BLACK U12\n\nAusschre
+ ibung: https://www.turnieragenda.ch/de/event/detail/8909\nReglement: http
+ s://www.turnieragenda.ch/ressources/rules/reglement_8909.pdf
 URL:https://www.turnieragenda.ch/de/event/detail/8909
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9153-D-D9-2027-02-28-@fcf-turniere
-DTSTAMP:20261211T053447Z
+DTSTAMP:20261212T052019Z
 DTSTART;TZID=Europe/Zurich:20270228T110000
 DTEND;TZID=Europe/Zurich:20270228T140000
 SUMMARY:Hallenturnier D9: Hallenturnier FC Münchwilen (Münchwilen)
