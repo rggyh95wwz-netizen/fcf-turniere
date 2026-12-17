@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8746-E-E1-2026-11-21-13001700@fcf-turniere
-DTSTAMP:20261216T151333Z
+DTSTAMP:20261217T105403Z
 DTSTART;TZID=Europe/Zurich:20261121T130000
 DTEND;TZID=Europe/Zurich:20261121T170000
 SUMMARY:Hallenturnier E1: 33. Hallenturnier FC Wiesendangen (Wiesendangen)
@@ -47,7 +47,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8746-E-E2-2026-11-28-@fcf-turniere
-DTSTAMP:20261216T151333Z
+DTSTAMP:20261217T105403Z
 DTSTART;TZID=Europe/Zurich:20261128T130000
 DTEND;TZID=Europe/Zurich:20261128T170000
 SUMMARY:ABGESAGT? Hallenturnier E2: 33. Hallenturnier FC Wiesendangen (Wie
@@ -69,7 +69,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8591-E-E1-2026-11-28-08301200@fcf-turniere
-DTSTAMP:20261216T151333Z
+DTSTAMP:20261217T105403Z
 DTSTART;TZID=Europe/Zurich:20261128T083000
 DTEND;TZID=Europe/Zurich:20261128T120000
 SUMMARY:Hallenturnier E1: 52. Hallenturnier FC Weinfelden-Bürglen (Weinfe
@@ -90,7 +90,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8746-E-E2-2026-11-28-13001700@fcf-turniere
-DTSTAMP:20261216T151333Z
+DTSTAMP:20261217T105403Z
 DTSTART;TZID=Europe/Zurich:20261128T130000
 DTEND;TZID=Europe/Zurich:20261128T170000
 SUMMARY:Hallenturnier E2: 33. Hallenturnier FC Wiesendangen (Wiesendangen)
@@ -110,7 +110,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8644-E-E1-2026-12-05-18002200@fcf-turniere
-DTSTAMP:20261216T151333Z
+DTSTAMP:20261217T105403Z
 DTSTART;TZID=Europe/Zurich:20261205T180000
 DTEND;TZID=Europe/Zurich:20261205T220000
 SUMMARY:Hallenturnier E1: FC Wängi - 19. Chlausturnier 2026 (Wängi)
@@ -130,7 +130,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8644-E-E2-2026-12-05-08001215@fcf-turniere
-DTSTAMP:20261216T151333Z
+DTSTAMP:20261217T105403Z
 DTSTART;TZID=Europe/Zurich:20261205T080000
 DTEND;TZID=Europe/Zurich:20261205T121500
 SUMMARY:Hallenturnier E2: FC Wängi - 19. Chlausturnier 2026 (Wängi)
@@ -151,7 +151,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8637-E-E-2027-01-10-@fcf-turniere
-DTSTAMP:20261216T151333Z
+DTSTAMP:20261217T105403Z
 DTSTART;TZID=Europe/Zurich:20270110T080000
 DTEND;TZID=Europe/Zurich:20270110T120000
 SUMMARY:Hallenturnier E: 53. Hallenturnier FC KS-Sulgen (Weinfelden)
@@ -173,7 +173,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8637-E-E1-2027-01-10-@fcf-turniere
-DTSTAMP:20261216T151333Z
+DTSTAMP:20261217T105403Z
 DTSTART;TZID=Europe/Zurich:20270110T130000
 DTEND;TZID=Europe/Zurich:20270110T170000
 SUMMARY:Hallenturnier E1: 53. Hallenturnier FC KS-Sulgen (Weinfelden)
@@ -194,7 +194,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8851-E-E2-2027-02-13-08001230@fcf-turniere
-DTSTAMP:20261216T151333Z
+DTSTAMP:20261217T105403Z
 DTSTART;TZID=Europe/Zurich:20270213T080000
 DTEND;TZID=Europe/Zurich:20270213T123000
 SUMMARY:Hallenturnier E2: 19. Juniorenhallenturnier SC Berg (Berg)
@@ -215,7 +215,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8851-E-E1-2027-02-13-13001730@fcf-turniere
-DTSTAMP:20261216T151333Z
+DTSTAMP:20261217T105403Z
 DTSTART;TZID=Europe/Zurich:20270213T130000
 DTEND;TZID=Europe/Zurich:20270213T173000
 SUMMARY:Hallenturnier E1: 19. Juniorenhallenturnier SC Berg (Berg)
@@ -224,19 +224,19 @@ DESCRIPTION:Team E | Kategorie E1 | 1. Stkl.\n\nZeit: Sa 13.02.2027\, 13:0
  0-17:30\nTreffpunkt: ca. 30 Min vor Spielbeginn\n\nHalle: Mehrzweckhalle 
  Berg\nAdresse: Anhauserstrasse 19\, 8572 Berg\nAnfahrt: 26 Min / 25 km ab
   Frauenfeld\n\nAngemeldet für FCF: FC Frauenfeld a\, FC Frauenfeld b\nSt
- atus: ausgebucht\n\nTrainer: noch offen\n\nAngemeldete Teams (10):\n- SC 
- Konstanz-Wollmatingen\n- FC Amriswil rot\n- FC Tägerwilen E1\n- FC Wäng
- i Ea\n- FC Wängi Ea1\n- FC Bischofszell E1\n- FC Frauenfeld a\n- FC Frau
- enfeld b\n- SC Berg\n- FC Weinfelden-Bürglen Ea\n\nAusschreibung: https:
- //www.turnieragenda.ch/de/event/detail/8851\nReglement: https://www.turni
- eragenda.ch/ressources/rules/reglement_8851.pdf
+ atus: offen\n\nTrainer: noch offen\n\nAngemeldete Teams (9):\n- SC Konsta
+ nz-Wollmatingen\n- FC Amriswil rot\n- FC Tägerwilen E1\n- FC Wängi Ea\n
+ - FC Wängi Ea1\n- FC Frauenfeld a\n- FC Frauenfeld b\n- SC Berg\n- FC We
+ infelden-Bürglen Ea\n\nAusschreibung: https://www.turnieragenda.ch/de/ev
+ ent/detail/8851\nReglement: https://www.turnieragenda.ch/ressources/rules
+ /reglement_8851.pdf
 URL:https://www.turnieragenda.ch/de/event/detail/8851
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8590-E-E1-2027-02-27-@fcf-turniere
-DTSTAMP:20261216T151333Z
+DTSTAMP:20261217T105403Z
 DTSTART;TZID=Europe/Zurich:20270227T110000
 DTEND;TZID=Europe/Zurich:20270227T140000
 SUMMARY:Hallenturnier E1: 7.YOUTH STARS TROPHY *QUALITURNIER 8* (Rafz)
@@ -257,7 +257,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8590-E-E2-2027-02-28-@fcf-turniere
-DTSTAMP:20261216T151333Z
+DTSTAMP:20261217T105403Z
 DTSTART;TZID=Europe/Zurich:20270228T080000
 DTEND;TZID=Europe/Zurich:20270228T120000
 SUMMARY:Hallenturnier E2: 7.YOUTH STARS TROPHY *QUALITURNIER 8* (Rafz)
