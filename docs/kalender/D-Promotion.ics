@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8591-D-D-2026-11-29-16151945@fcf-turniere
-DTSTAMP:20261221T113936Z
+DTSTAMP:20261222T111017Z
 DTSTART;TZID=Europe/Zurich:20261129T161500
 DTEND;TZID=Europe/Zurich:20261129T194500
 SUMMARY:Hallenturnier D: 52. Hallenturnier FC Weinfelden-Bürglen (Weinfel
@@ -48,7 +48,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8909-D-D-2026-12-12-13151730@fcf-turniere
-DTSTAMP:20261221T113936Z
+DTSTAMP:20261222T111017Z
 DTSTART;TZID=Europe/Zurich:20261212T131500
 DTEND;TZID=Europe/Zurich:20261212T173000
 SUMMARY:ABGESAGT? Hallenturnier D: 38. Adventsturnier SC Veltheim 2026 (Wi
@@ -72,7 +72,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8909-D-D-2026-12-12-13451820@fcf-turniere
-DTSTAMP:20261221T113936Z
+DTSTAMP:20261222T111017Z
 DTSTART;TZID=Europe/Zurich:20261212T134500
 DTEND;TZID=Europe/Zurich:20261212T182000
 SUMMARY:Hallenturnier D: 38. Adventsturnier SC Veltheim 2026 (Winterthur)
@@ -95,7 +95,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8462-D-D9-2026-12-13-@fcf-turniere
-DTSTAMP:20261221T113936Z
+DTSTAMP:20261222T111017Z
 DTSTART;TZID=Europe/Zurich:20261213T080000
 DTEND;TZID=Europe/Zurich:20261213T170000
 SUMMARY:ABGESAGT? Hallenturnier D9: RAIFFEISEN Futsal Juniors CUP (Amriswi
@@ -118,7 +118,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8462-D-D9-2026-12-13-@fcf-turniere
-DTSTAMP:20261221T113936Z
+DTSTAMP:20261222T111017Z
 DTSTART;TZID=Europe/Zurich:20261213T080000
 DTEND;TZID=Europe/Zurich:20261213T170000
 SUMMARY:Hallenturnier D9: RAIFFEISEN Futsal Juniors CUP (Amriswil)
@@ -140,7 +140,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8217-D-D9-2027-01-10-@fcf-turniere
-DTSTAMP:20261221T113936Z
+DTSTAMP:20261222T111017Z
 DTSTART;TZID=Europe/Zurich:20270110T130000
 DTEND;TZID=Europe/Zurich:20270110T170000
 SUMMARY:Hallenturnier D9: Hallenmasters powered by Elektro Widmer (Bazenhe
@@ -164,7 +164,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:8748-D-D9-2027-01-31-@fcf-turniere
-DTSTAMP:20261221T113936Z
+DTSTAMP:20261222T111017Z
 DTSTART;TZID=Europe/Zurich:20270131T080000
 DTEND;TZID=Europe/Zurich:20270131T120000
 SUMMARY:Hallenturnier D9: Wiler Bär Cup (Wil SG)
@@ -186,7 +186,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:9153-D-D9-2027-02-28-@fcf-turniere
-DTSTAMP:20261221T113936Z
+DTSTAMP:20261222T111017Z
 DTSTART;TZID=Europe/Zurich:20270228T110000
 DTEND;TZID=Europe/Zurich:20270228T140000
 SUMMARY:Hallenturnier D9: Hallenturnier FC Münchwilen (Münchwilen)
@@ -199,11 +199,10 @@ DESCRIPTION:Team D-Promotion | Kategorie D9 | 1. Stkl. / 2. Stkl.\n1. Stä
  rasse 33\, 9542 Münchwilen\nAnfahrt: 17 Min / 16 km ab Frauenfeld\n\nAng
  emeldet für FCF: FC Frauenfeld\, FC Frauenfeld B\nStatus: ausgebucht\n\n
  Trainer: noch offen\n\nAngemeldete Teams (8):\n- FC Wil 1900 De 2Stkl\n- 
- FC Münchwilen Fc Münchwilen D9a\n- FC Münchwilen Fc Münchwilen D9b\n-
-  FC Flawil\n- FC Frauenfeld\n- FC Frauenfeld B\n- FC Henau Db1\n- FC Hena
- u Db2\n\nAusschreibung: https://www.turnieragenda.ch/de/event/detail/9153
- \nReglement: https://www.turnieragenda.ch/ressources/rules/reglement_9153
- .pdf
+ FC Münchwilen D9a\n- FC Münchwilen D9b\n- FC Flawil\n- FC Frauenfeld\n-
+  FC Frauenfeld B\n- FC Henau Db1\n- FC Henau Db2\n\nAusschreibung: https:
+ //www.turnieragenda.ch/de/event/detail/9153\nReglement: https://www.turni
+ eragenda.ch/ressources/rules/reglement_9153.pdf
 URL:https://www.turnieragenda.ch/de/event/detail/9153
 STATUS:CONFIRMED
 TRANSP:OPAQUE
